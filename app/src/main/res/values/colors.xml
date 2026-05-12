@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Gradient Colors -->
+    <color name="gradient_start">#6366F1</color>
+    <color name="gradient_end">#A855F7</color>
+
+    <!-- Material 3 Palette Overrides -->
+    <color name="primary">#6366F1</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#E0E7FF</color>
+    <color name="onPrimaryContainer">#312E81</color>
+
+    <color name="secondary">#A855F7</color>
+    <color name="onSecondary">#FFFFFF</color>
+
+    <color name="surface">#F8FAFC</color>
+    <color name="onSurface">#1E293B</color>
+    <color name="surfaceVariant">#F1F5F9</color>
+
+    <!-- Accent Colors -->
+    <color name="streak_gold">#F59E0B</color>
+    <color name="progress_track">#E2E8F0</color>
+
+    <!-- Dark Mode Support (Optional overrides) -->
+    <color name="bg_dark">#0F172A</color>
+    <color name="card_dark">#1E293B</color>
+</resources>

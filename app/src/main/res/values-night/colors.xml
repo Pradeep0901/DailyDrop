@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Colors -->
+    <color name="gradient_start">#1E1B4B</color>
+    <color name="gradient_end">#4C1D95</color>
+
+    <color name="primary">#818CF8</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#312E81</color>
+    <color name="onPrimaryContainer">#E0E7FF</color>
+
+    <color name="secondary">#C084FC</color>
+    <color name="onSecondary">#FFFFFF</color>
+
+    <color name="surface">#0F172A</color>
+    <color name="onSurface">#F8FAFC</color>
+    <color name="surfaceVariant">#1E293B</color>
+
+    <color name="streak_gold">#FBBF24</color>
+    <color name="progress_track">#334155</color>
+</resources>
